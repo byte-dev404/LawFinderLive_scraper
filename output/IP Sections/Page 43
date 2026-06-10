@@ -1,0 +1,307 @@
+
+        <div id="main">
+                <ul id="ulJudText" style="margin-left: -40px;"><font face="Noto Serif"><br><font color="blue"><b><p align="left"></p><div class="row  hidden-print"><div class="col-lg-5 col-md-5 col-sm-5 col-xs-12"><font size="-1" face="verdana" color="blue"><b>This judgement ranked 43 out of 822</b><span class="hidden-print"> ( <a href="Judgement.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PLUV25gv%2fdFwH1dsq3%2b8cwxyWgrwc5TEDKA0bC6ze%2b3g0mVL7yidh10ZTrNpZQ3%2b4TzR%2bwWZoI7B7F9yDDdcdu9%2bkDB%2fTMuWkAd8VJtJuQi8kDvVERjKwjmVcZUuqbnEJPsOkUYanQqkqAeQfFf%2fv8D&amp;LCTERMINAL=0&amp;LCMATCHES=0">Previous</a>  <a href="Results.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PLUV25gv%2fdFwH1dsq3%2b8cwxxph0VtNUZAz0C1GAFCqn7WxqKkHDJGufFcrw1k6Bm6GuI2QJDMon2BaEEGsdpPj0zklxziBo1qADLj3vVBTo3qHpF9K9CGbMV7a%2f93WY84kbJ7nJdeymc4qrq1zUkmzY&amp;LCTERMINAL=0&amp;LCMATCHES=0">Hitlist</a>  <a href="Judgement.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PLUV25gv%2fdFwH1dsq3%2b8cwxdbor6iBP9N9G28vj02km2nW%2bMQ%2fGILElY008AzJFOwondgwGBQUg%2fd4p%2fqn%2f0CJ9kKxzZI9UEV0IQ5Vakxl2BjXI%2bbklRoXpqsd2R6Ey906ajdz23%2bXjOC4z9eGmQhC%2b&amp;LCTERMINAL=0&amp;LCMATCHES=0">Next</a> ) </span></font></div><div class="col-lg-7 col-md-7 col-sm-7 col-xs-12" style="margin-top: -10px;"><table><tbody><tr><td><div id="divAsq"><a href="AI.aspx?v=996%2fGM07%2bZVfSPYS3OZATHPtsduWgffyOKDt4XBjw2Avb89DVmcuHlpiAXgdg59euiGii76wdwTN1blAwmp6bw%3d%3d" target="_blank" "=""><i data-toggle="tooltip" data-placement="bottom" title="Ask questions on this judgment " data-trigger="hover" class="material-symbols-outlined" style="font-size:36px  !important;color:black">psychology_alt</i></a></div></td><td><div id="divSeq"><a href="AISummary.aspx?v=996%2fGM07%2bZVfSPYS3OZATKLG2Ty%2fo71QDR0hAPuMn1L2QbDMu9Erzv7XbZeNZu%2bNz36jHLc4I5MTsr4sLRRyPQ%3d%3d" target="_blank" "=""><i data-toggle="tooltip" data-placement="bottom" title="AI Generated Sequence of Events " data-trigger="hover" class="material-symbols-outlined" style="font-size:36px  !important;color:Coral">cognition_2</i></a></div></td><td><div id="divRatio"><a href="AISummary.aspx?v=996%2fGM07%2bZVfSPYS3OZATMlaVoMFU4EjE%2fkjQUBHqu7%2bOIsCVtkWRl64m1uVeJUPEAD2CxYh9XDpPQJcOunL5w%3d%3d" target="_blank" "=""><i data-toggle="tooltip" data-placement="bottom" title="AI Analysis of Judgment - Arguments and Ratio decidendi" data-trigger="hover" class="material-symbols-outlined" style="font-size:36px  !important;color:Blue">cognition_2</i></a></div></td><td><div id="divSummary"><a href="AISummary.aspx?v=1WfdBISQqu4%2biV0Pgq39qyxfquEpO5OvJgDVo2e2Rbp6jnYLh%2fNaIv57J59umOqM" target="_blank" "=""><i data-toggle="tooltip" data-placement="bottom" title="AI Summary of Judgment" data-trigger="hover" class="material-symbols-outlined" style="font-size:36px  !important;color:Black">cognition</i></a></div></td><td><div id="divBareActBookIPC"><a href="#" onclick="getBareActByName('Indian Penal Code, 1860')"> <i data-toggle="tooltip" data-placement="bottom" title="Indian Penal Code, 1860" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:Crimson">local_library</i></a></div></td><td><div id="divBareActBookEvidence"><a href="#" onclick="getBareActByName('Indian Evidence Act, 1872')"> <i data-toggle="tooltip" data-placement="bottom" title="Indian Evidence Act, 1872" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:YellowGreen">local_library</i></a></div></td><td><div id="divBareActBookCPC"><a href="#" onclick="getBareActByName('Code of Civil Procedure, 1908')"> <i data-toggle="tooltip" data-placement="bottom" title="Code of Civil Procedure, 1908" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:SlateBlue">local_library</i></a></div></td><td><div id="divBareActBookCRPC"><a href="#" onclick="getBareActByName('Code of Criminal Procedure, 1973')"> <i data-toggle="tooltip" data-placement="bottom" title="Code of Criminal Procedure, 1973" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:red">local_library</i></a></div></td><td><div id="divBareActBook"><a href="#" onclick="getBareAct()"> <i data-toggle="tooltip" data-placement="bottom" title="Open any Bare Act or Rule from list of over 21000" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:brown">local_library</i></a></div></td><td><div id="divReading"><a href="#" onclick="ShowReadingPopup()"> <i data-toggle="tooltip" data-placement="bottom" title="Highlight important words and sentence while reading long judgments" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:orange">light</i></a></div></td><td><div id="divPhotoPrint"><a href="viewpp.aspx?v=pv8x3FZFM3HL1zG9xSPnQ12MLXGANSqcEfp3%2b9uh2yBYaShuGrDCyAl%2fGtQkJ9e3MaA6dTsqOQdwa2F0oq74ag%3d%3d" target="_blank" "=""><i data-toggle="tooltip" data-placement="bottom" title="Original Photo-Print" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:Orange">photo_camera</i></a></div></td><td><div id="divPrint"><a href="#" onclick="printJudg()"><i data-toggle="tooltip" data-placement="bottom" title="Print Judgment" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:OliveDrab">print</i></a></div></td><td><div id="divPdf"><a href="viewdoc.aspx?v=pv8x3FZFM3HL1zG9xSPnQ0QwNSZr79SLdtj8bIA8P8v7jSWMnEUQnw0wkzu6dKouFIUQAiLFW7%2bqU3ZgRTYU%2bxYzMOhpJm1eZwwLTHQfyZ0DmDF5oMa5xp6ielfx5Uaue3ZsIWtbFMVJRtjZAgCpGg%3d%3d" target="_blank"><i data-toggle="tooltip" data-placement="bottom" title="Save As PDF (Legal)" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:red">picture_as_pdf</i></a></div></td><td><div id="divPdfA4"><a href="viewdoc.aspx?v=pv8x3FZFM3HL1zG9xSPnQ0QwNSZr79SLdtj8bIA8P8t%2bpJ0zDPT30mgDem8PvYTXTUc3cEsmUVYuHEX7PTXMpIAlT2O2ze6jxBHgG6YJziApuutyG8aIurUl16DvVM0Oe0W6gKf7yaMY6x7OOlTBlg%3d%3d" target="_blank"><i data-toggle="tooltip" data-placement="bottom" title="Save As PDF (A4)" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:black">picture_as_pdf</i></a></div></td><td><div id="divLabel"><i data-toggle="tooltip" data-placement="bottom" title="Judgment Label" data-trigger="hover" id="lblBlank" class="material-icons" style="font-size:48px  !important;color:Silver">stop</i></div></td><td><div id="divNotes"><a class="popup" onclick="togglePop4()"><i data-toggle="tooltip" data-placement="bottom" title="Write a note on this judgment" data-trigger="hover" id="notesBlank" class="material-icons" style="font-size:36px  !important;color:Silver">note_add</i><i class="popuptext" id="notesHive">
+									<p data-toggle="tooltip" data-placement="bottom" title="Enter your notes in the text box below. (Max 512 chars)" data-trigger="hover" style="font-size:10px !important;color:black;text-align: left;margin-left:14px;font-style: normal;">Notes <i class="fa fa-question-circle" style="font-size:15px;color:lightgreen"></i></p>
+									<textarea id="txtNotes" rows="5" cols="20"></textarea>
+									<hr style="margin: 5px 0px">
+									<input type="button" id="btnDelNotes" value="Delete" style="margin-right:20px;" onclick="deleteNotes()">
+									<input type="button" id="btnSavesNotes" value="Save" onclick="saveNotes()"></i></a></div></td><td><div id="divFeedback"><a href="#" onclick="ShowFeedbackPopup()"> <i data-toggle="tooltip" data-placement="bottom" title="Report mistakes in this judgment" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:blue">feedback</i></a></div></td></tr></tbody></table></div></div><div class="container hidden-print" style="margin-top:8px"><div class="row"><div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" style="margin-bottom:1px;  margin-left:-20px;"><table><tbody><tr><td><a href="Results.aspx?v=K1zXLa8TXNkN1jPVEfl5SrU7jQnRBprCjJZA4hqUMiLP30CWC3BK%2bbYu0CZXfxIU3YBX6Tf38El9hXUgtfBxTKYfCHjYbH%2b0h0MMGs%2b6CQG0X8Cg6Eqyfy4Y2wnLUvJTtild6ZtjGSkqDOil82seiA%3d%3d&amp;LCTERMINAL=0&amp;LCMATCHES=0" target="_blank"><i data-toggle="tooltip" data-placement="bottom" title="Click to see where cited. Cited 1 times..." data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:Gold">star</i></a></td> </tr></tbody></table></div><div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 " style="margin-bottom:8px; margin-left:8px;"><table style="margin-left:-20px"><tbody><tr><td><a role="menuitem" tabindex="-1" target="_blank" href="jlink.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PJJ%2fxNANY1rtJ%2fJC0RyLOkC%2bVUqvpXC67lm3TgCd5OAULrTI9oeVLo8xMn1JgBNDLyGYVSTh%2ffQ7mNWC7P3gzZhoziYB%2fYJxnlm9EVNl8ULKKkZC92GQ9hgn2M%2bUlz0Xx4vHqk%2bqNGMXi4p1vGonGM4&amp;tid=0&amp;oType=T#o1"> <i data-toggle="popover" role="button" data-placement="bottom" title="&lt;span style='color:red;font-weight:bold;'&gt;Case might be Overruled, click for details&lt;/span&gt;" data-content="&lt;span style='font-weight:normal;'&gt;not an authority on the construction of Section - Telecom Disputes Settlement And Appellate Tribunal, 2012&lt;/span&gt;" data-trigger="hover" class="material-icons" style="font-size:36px  !important;color:#df0202;">flag</i></a></td> </tr></tbody></table></div></div></div></b></font><hr style="margin-top:-5px;">
+                                    <div align="JUSTIFY">
+                                    <font face="Noto Serif">
+                                    Oil India Limited v. Union of India, (TDSAT)(New Delhi) : Law Finder Doc Id # 1477325<p></p><div class="noselect"><font color="blue">Use Law Finder doc id for citation. </font></div><p> </p><p></p><center><font color="#CC0000"><b>TELECOM DISPUTES SETTLEMENT AND APPELLATE TRIBUNAL</b></font><p>(New Delhi)</p><p>Before:-Mr. Justice S.B. Sinha, Chairperson and Mr. P.K. Rastogi, Member.</p><p>Petition No. 272 of 2011. D/d.17.8.2011.</p><p>Oil India Limited - Petitioner</p><p><font color="#CC0000">Versus</font></p><p>Union of India &amp; Anr. - Respondents</p></center><p>For the Petitioner :- Mr. Gopal Jain and Mr. Navnit Kumar, Advocates.</p><p>
+For the Respondent :- None.</p><p>
+</p><p align="center"><b>IMPORTANT</b></p><p>
+</p><p align="center"><b><i>Revenue generated under IP-I registration for activities such as dark fiber, co-location, and passive infrastructure leasing cannot be treated as revenue under NLD services for calculating license fees.</i></b></p>
+<font color="#CC0000"><b>A. Indian Telegraph Act, 1885 <span class=" shighlight "> Section</span> <!--4--><a style="color: #3300FF; text-decoration: none" class="section-text" onclick="getSectionText(this);" href="ACA089">4</a> License Fee Assessment - Activities under <span class=" shighlight "> IP</span>-I registration distinct from licensed activities under NLD service license - Revenue earned from IP-I registration activities like dark fiber and passive infrastructure leasing cannot be included in Adjusted Gross Revenue (AGR) for NLD license fee calculation.</b></font><p>
+[Paras <a href="#15">15</a>, <a href="#17">17</a>, <a href="#24">24</a>, <a href="#25">25</a>]</p><p>
+<font color="#CC0000"><b>B. License Fee Assessment Impugned demand based on AGR calculation including IP-I registration revenue - Demand found inconsistent and contradictory as it relied on a pending Supreme Court judgment - Held, demand unsustainable and set aside subject to final decision of the Supreme Court.</b></font></p><p>
+[Paras <a href="#26">26</a>, <a href="#27">27</a>, <a href="#28">28</a>]</p><p>
+</p><p align="right"><font color="#FFFFFF"><sup><size=-2>E/MM/11/4/2025</size=-2></sup></font></p><p>
+</p><p align="center">JUDGMENT</p><p>
+<b>Mr. Justice S.B. Sinha, Chairperson.</b> - The petitioner is a public sector undertaking. It applied for and was granted a license for carrying out NLD operations in terms of section <!--4--><a style="color: #3300FF; text-decoration: none" class="section-text" onclick="getSectionText(this);" href="ACA089">4</a> of the Indian Telegraph Act, 1885 (the Act). It also was granted ISP Registration Certificate. In terms of the said certificate only sum of Re.1.00 only was to be paid. It is not a licensee within the meaning of Section 4 of the Act. No license fee is also payable therefor. With the Registration Certificate granted to the petitioner dated 17.2.2003 a copy of the guidelines for registration of Infrastructure Provider Category-I was also annexed, clause 8 whereof reads as under:</p><p>
+</p><ul>"8.The IP-I registered company shall provide dark fibres, Right of Way, duct space, towers on lease/rent out/sale basis to the licensees of telecom services on mutually agreed terms and conditions."<p></p></ul>
+2. The purpose of grant of such certificate, inter alia, is to establish and maintain the assets such as dark fiber, right of way, duct space and tower was to grant of lease/rent/sell basis to the licensees of the telecom services. According to the petitioner its activities under the IP-I Registration and NLD Service License are different being as under:<p>
+</p><p align="center"><b>Activities Carried Out By The Petitioner /oil India Limited Under Its Ip-I Registration And Nld Service License</b></p>
+<center>
+	<table width="50%" border="1" bordercolor="#e6e6e6" cellpadding="4" cellspacing="0">
+		<colgroup><col width="15*">
+		<col width="60*">
+		<col width="64*">
+		<col width="57*">
+		<col width="60*">
+		</colgroup><tbody><tr valign="TOP">
+			<td width="6%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2"><b>Serial
+				No.</b></font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2"><b>Activities
+				Carried out under the IP-I Registration</b></font></font></p><p>
+			</p></td>
+			<td width="25%">
+				<p><font face="Noto Serif, serif"><font size="2"><b>Whether carried
+				out under the NLD Service License</b></font></font></p><p>
+			</p></td>
+			<td width="22%">
+				<p><font face="Noto Serif, serif"><font size="2"><b>Activities
+				carried out under the NLD Service License</b></font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2"><b>Whether carried
+				out under the IP-I Registration</b></font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="6%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">1.</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">Dark Fibers</font></font></p><p>
+			</p></td>
+			<td width="25%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+			<td width="22%">
+				<p><font face="Noto Serif, serif"><font size="2">Switch bearer
+				telecommunication services over long distance</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="6%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">2.</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">Right of Way</font></font></p><p>
+			</p></td>
+			<td width="25%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+			<td width="22%">
+				<p><font face="Noto Serif, serif"><font size="2">Leased circuit
+				(i.e. bandwidth)</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="6%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">3.</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">Duct Space</font></font></p><p>
+			</p></td>
+			<td width="25%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+			<td width="22%">
+				<p><br>
+				</p><p>
+			</p></td>
+			<td width="23%">
+				<p><br>
+				</p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="6%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">4.</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">Tower</font></font></p><p>
+			</p></td>
+			<td width="25%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+			<td width="22%">
+				<p><br>
+				</p><p>
+			</p></td>
+			<td width="23%">
+				<p><br>
+				</p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="6%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">5.</font></font></p><p>
+			</p></td>
+			<td width="23%">
+				<p><font face="Noto Serif, serif"><font size="2">Co-location</font></font></p><p>
+			</p></td>
+			<td width="25%">
+				<p><font face="Noto Serif, serif"><font size="2">No</font></font></p><p>
+			</p></td>
+			<td width="22%">
+				<p><br>
+				</p><p>
+			</p></td>
+			<td width="23%">
+				<p><br>
+				</p><p>
+			</p></td>
+		</tr>
+	</tbody></table>
+</center>
+<p>
+3. This petition was filed by the petitioner being aggrieved by and dissatisfied with an order dated 19.4.2011 levying a sum of Rs. 74,20,037/- purported to be towards license fee being in the following terms:</p><p>
+</p><ul>"This concerns Annual Licence Fee assessment for the financial year 2007-08 and 2008-09 in respect NLD service.<p></p></ul>
+<ul>2. I am directed to state that your representation dated 04-03-2011 on the above subject has been examined and it is conveyed that the Revenue from Telecom business (under IP-I) of Rs. 620.17 lackhs shown in the Audited Reconciliation statement for the year 2008-09 has been CORRECTLY added back to the Gross Revenue in the four quarters and licensee fee @6% has been calculated on it.<p></p></ul>
+<ul>3. The above mentioned license fee due is still outstanding. You are directed to remit the sum of Rs. 74,20,037/- along with interest calculated up to the date of payment IMMEDIATELY.<p></p></ul>
+<ul>4. DOT may however undertake examination of other records for these years at a later date.<p></p></ul>
+<ul>5. This assessment is governed by the interim order of the Hon'ble Supreme Court of India dated 08.01.2008 and is subject to the final outcome of the AGR case."<p></p></ul>
+6. The said amount purported to be upon determination of AGR includes revenue from dark fiber under IP-I is Rs. 6,20,70,000/-.<p>
+7.Was the said amount payable to the respondent is the question?</p><p>
+8. It has been noticed heretobefore that the impugned demand was made relying on or on the basis of a decision of this Tribunal dated 30.8.2007.</p><p>
+9. Indisputably the said matter is pending in appeal before the Supreme Court of India.</p><p>
+10. The question which arose for consideration therein was as to whether AGR could be calculated in respect of activities which are stricto sensu not licensed activities.</p><p>
+11. By a judgment and order dated 7.7.2006 passed in Petition No.7 of 2003, it was held:</p><p>
+</p><ul>"We have already noticed that under section <!--4--><a style="color: #3300FF; text-decoration: none" class="section-text" onclick="getSectionText(this);" href="ACA089">4</a> of the Telegraph Act, Government has the power of transferring its privileges by way of licence to any person and to receive consideration of such payment as it thinks fit. According to the learned ASG the word "as it thinks fit" empowers the Government to levy such a licence fee as its thinks fit without any limitation. Therefore, if the Government incorporates a definition of AGR by which the Government is entitled to collect a percentage share from the gross revenue of the licensee irrespective of the source and nature of revenue the same is permissible. In other words, according to the learned counsel this wide power of collecting consideration "as it thinks fit" given to the Government in the proviso to Section 4 empowers the Central Government to demand and collect a share from the revenue of the licensee irrespective of the fact whether such revenue is derived from licensed activity or not and only option the licensee has is to accept the offer or not. And once it accepts the offer, the same cannot be challenged. Petitioners dispute this proposition. We also think that this proposition is too wide to be accepted. We will have to first analyse what is the right of the Government that could be transferred under Section 4. A plain reading of this Section and its proviso shows the Government has the exclusive privilege of establishing, maintaining and working of a Telegraph (in this case, Telecommunication). Therefore, this right conferred under section <!--4--><a style="color: #3300FF; text-decoration: none" class="section-text" onclick="getSectionText(this);" href="ACA089">4</a> of the Telegraph Act is confined to "establishing", "maintaining" and "working of a telecommunication". The scope of the licence does not go beyond the three activities mentioned therein. Proviso to that Section empowers the Central Government to transfer that privilege of establishing, maintaining or working of a telecommunication to any person by way of licence for consideration by such payments as the Government thinks fit. A careful reading of the Section indicates that the consideration contemplated therein is only for the privilege the Government has i.e. to establishing, maintaining or working of a telegraph and not beyond that. Therefore, if the Central Government thinks it fit to transfer this privilege for a fixed sum of money and the licensee accepts that demand, there can be no further dispute but if the Government chooses to take a percentage share of the gross revenue of the licensee as its consideration then it is logical to conclude that such sharing can be only of gross revenue derived from the transferred privilege of establishing, maintaining and working of telecommunication. <span id="o2" class=" texthighlight ">In our opinion, it</span> would be doing violence to the Section if we are to accept the argument of the learned counsel for the 1st Respondent that words "as it thinks fit" found in the proviso would allow the Government to demand and collect a share of revenue from all the activities of the licensee irrespective of the fact whether such revenue is traceable to the revenue realized from the activities under the licence or not."<p></p></ul>
+12. The matter was referred to the TRAI for its recommendations as to whether some of the activities would come within the purview of the licensed activities. The TRAI made its recommendations pursuant thereto and by reason of a judgment and order dated 30.8.2007 the said recommendations were accepted, inter alia, opining:<p>
+</p><ul>"We would like to emphasize about a basic factor which has to be always kept in mind while undertaking this exercise. The license uses the works, revenue arising from licensed activity. Therefore, one has to always apply the test whether the revenue sought to be included in AGR arises from licensed activity."<p></p></ul>
+<ul>…………………………………<p></p></ul>
+<ul>"7.<b>Income from sale/lease of Passive Infrastructure like towers, dark fibre etc</b>.<p></p></ul>
+<ul>The petitioner submitted that setting up of passive infrastructure like towers is not an activity which requires license. Even under the present scheme, the tower structure is being erected by independent parties and is being offered to service providers on rent. Similar activity when carried out by a service provider should not be treated as part of licensed activity. Therefore, revenue earned from rent/leasing out passive infrastructure should not form part of AGR. Petitioners also argued that renting/leasing of dark fibre, towers etc. is carried out by IP-1 Operators. These operators do not require any license. Therefore, it is a non-licensed activity and should be out of purview of AGR. According to TRAI, service providers create assets for establishing, maintaining and carrying out telecom activities and capabilities to provide towers and dark fibres on rent emanate from licence. The licensees have special privilege like right of way which facilitates laying down of ducts and fibre. This facility is not available to independent/non-licensed operators. Accordingly, TRAI recommended that renting and leasing of passive infrastructures by service providers is part of normal telecom activity and should, therefore, be part of AGR. <span id="o1" class=" texthighlight ">We agree with the reasoning</span> of the TRAI and affirm its recommendation that revenue from rent of towers, dark fibres etc. should be part of AGR."<p></p></ul>
+13. This Tribunal, therefore, was of the opinion that the activities of a licensee so far as running/leasing of dark fiber and rent of towers are concerned, would be a part of normal telecom activity.<p>
+14. What was accepted was the recommendations of TRAI, which related to the activities of the licensees and not the activities of IP-I Registration holder.</p><p>
+15. The petitioner has furnished the following details.</p><p>
+</p><ul>"The revenue earned from the active service under the NLD during the period as under:<p></p></ul>
+<center>
+	<table width="30%" border="1" bordercolor="#e6e6e6" cellpadding="4" cellspacing="0">
+		<colgroup><col width="126*">
+		<col width="130*">
+		</colgroup><tbody><tr valign="TOP">
+			<td width="49%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2"><b>Year</b></font></font></p><p>
+			</p></td>
+			<td width="51%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2"><b>Gross
+				Revenue</b></font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="49%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">2007-08</font></font></p><p>
+			</p></td>
+			<td width="51%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">Nil</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="49%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">2008-09</font></font></p><p>
+			</p></td>
+			<td width="51%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">Nil</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="49%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">2009-10</font></font></p><p>
+			</p></td>
+			<td width="51%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">3.04
+				Lakhs</font></font></p><p>
+			</p></td>
+		</tr>
+	</tbody></table>
+</center>
+<p>
+</p><ul>The petitioner, like other telecom licenses (unified service provider etc), NLD operators have to pay revenue share as license fee to DOT/Respondent No.1 under the regime of present National Telecom Policy of Government of India. The annual license fee for NLD operators is presently 6% of the Adjusted Gross Revenue (AGR). Given the above backdrop, the revenue from telecom services under IP-I need not be shared with DOT and hence can be deducted from the total telecom revenue in the audited AGR statement for the years 2007-08 and 2008-09 to arrive at total revenue earnings from the NLD business and the same was nil. Therefore, since AGR under the NLD License was nil, for the periods of 2007-08 and 2008-09, no license fee was paid to DOT for the aforesaid period. It is pertinent to mention here that as per Clause-2 of the Schedule-I of the NLD Service license Agreement, NLD service refers only to:- a) Switch bearer telecommunications services over long distance and b) Leased circuit (i.e. bandwidth). These services do not include the lease of any telecom infrastructure such as dark fibre, tower etc. Therefore, the revenue earned from the leasing of telecom infrastructure e.g. dark fibre, co-location etc. under IP-I registration as in the case of the petitioner herein is not a part of the NLD revenue as services of dark fibre, co-location are not included in the definition of NLD services."<p></p></ul>
+16. The impugned order of assessment of licensed activities of petitioner as a NLD licensee reads as under:<p>
+</p><ul>"Subject: Assessment of Annual Licence Fee dues for the Financial year 2007-08 and 2008-09 - M/s Oil India Ltd.</ul>
+- NLD Licence.<p>
+</p><ul>This concerns Annual Licence Fee assessment for the financial year 2007-08 and 2008-09 in respect NLD service. The Audited AGR statements, Audited Annual Accounts and Reconciliation Statement submitted by you for the financial year 2007-08 and 2008-09 have been taken into consideration for the assessment.<p></p></ul>
+<ul>2. The summary of the assessment is as under:-<p></p></ul>
+<ul>(a) Licensee fee dues pertaining to NLD service for the f.y. 2007-08 are "NIL"<p></p></ul>
+<ul>(b) The revenue from Telecom business (Under IP- 1) has been taken for assessment of license fee as per TDSAT judgment dated 30-08-2007.<p></p></ul>
+<ul>(c) Since, "NIL" revenue, from NLD Business has been shown in the Audited Reconciliation statement for the year 2008-09, the Gross Revenue from Telecom business (under IP-I) of Rs. 620.17 Lacs shown in the Audited Reconciliation statement for the year 2008-09 has been equally added back in the four quarters and licensee fee @6% has been calculated on it. The calculation sheet is enclosed herewith. Interest on the outstanding license fee has been calculated upto 31.01.2011.<p></p></ul>
+<ul>(d) The summary of outstanding dues on account of license fee pertaining to 2008-09 is as under<p></p></ul>
+<center>
+	<table width="35%" border="1" bordercolor="#e6e6e6" cellpadding="4" cellspacing="0">
+		<colgroup><col width="176*">
+		<col width="80*">
+		</colgroup><tbody><tr valign="TOP">
+			<td width="69%">
+				<p align="LEFT"><br>
+				</p><p>
+			</p></td>
+			<td width="31%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2"><b>Fig.
+				in Rs.</b></font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="69%">
+				<p align="LEFT"><font face="Noto Serif, serif"><font size="2">Interest
+				due as on 31.1.2011</font></font></p><p>
+			</p></td>
+			<td width="31%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">1,370,698</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="69%">
+				<p align="LEFT"><font face="Noto Serif, serif"><font size="2">Principal
+				due as on 31.01.2011</font></font></p><p>
+			</p></td>
+			<td width="31%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">3,721,020</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="69%">
+				<p align="LEFT"><font face="Noto Serif, serif"><font size="2">Total
+				due as on 31.01.2011</font></font></p><p>
+			</p></td>
+			<td width="31%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">5,091,718</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="69%">
+				<p align="LEFT"><font face="Noto Serif, serif"><font size="2">Penalty
+				and interest on penalty</font></font></p><p>
+			</p></td>
+			<td width="31%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">2,328,319</font></font></p><p>
+			</p></td>
+		</tr>
+		<tr valign="TOP">
+			<td width="69%">
+				<p align="LEFT"><font face="Noto Serif, serif"><font size="2">Total
+				Dues as on 31.01.2011</font></font></p><p>
+			</p></td>
+			<td width="31%">
+				<p align="CENTER"><font face="Noto Serif, serif"><font size="2">7,420,037</font></font></p><p>
+			</p></td>
+		</tr>
+	</tbody></table>
+</center>
+<p>
+</p><ul>You are required to make payment of principal amount of Licence Fee, penalty and interest calculated upto 31-01-2011 amounting to Rs. 74,20,037 (Rs.Seventy four lakhs twenty thousands thirty seven only) within seven (7) days of the issue of this letter.<p></p></ul>
+<ul>4. DoT may however undertake examination of other records for these years at a later date.<p></p></ul>
+<ul>5. The present assessment and demand is subject to the outcome of AGR case pending in Hon'ble Supreme Court of India."<p></p></ul>
+17. In passing the said order of assessment the revenue from telecom business (under IP-I) had been taken into consideration. What has, however, not been taken into consideration is that grant of a registration certificate was not and could not be treated to be a grant of a license within the meaning of the Proviso appended to Section 4 of the Act.<p>
+18. This Tribunal was not concerned with the amount which was to be paid by the IP Registration holder. It's activities thereunder were not the activities of a licensee under the 1885 Act.</p><p>
+19. The Respondent has filed a reply wherein a contention has been raised that the communication dated 19.4.2011 has been issued on account of the outstanding license fee for the financial year 2007- 2008 and 2008-2009. We may notice that the petitioner, inter alia, has raised a contention that providing services of basic telecom infrastructure like dark fiber, co-location etc. having been initiated much prior to the revenue earned therefrom, and the NLD service licenses are totally independent and distinct from each other.</p><p>
+20. It was furthermore contended:</p><p>
+</p><ul>"i. The expression Revenue as defined in Clause 31 of the NLD Service License Agreement dated December 27, 2007 clearly stipulates that it covers revenue income accruing by way of providing NLD services under the license. The same will not include the revenue generated from the activities carried out under a IP-I registration. Therefore, the impugned decision of DOT/Respondents herein is totally erroneous and deserved to be quashed.<p></p></ul>
+<ul>……………………………<p></p></ul>
+<ul>n. The DOT has itself stated in its demand notice dated January 9, 2011 and the impugned decision dated April, 19, 2011 that the said demand is subject to the final outcome of the AGR case pending before the Hon'ble Supreme Court of India. Given this backdrop, it would have been appropriate for DOT not to enforce its demand till the issue is finally decided by the Hon'ble Apex Court. Furthermore, it is submitted before this Hon'ble Court that till date the Petitioner has been paying license fee@6% of the AGR earned from the services as defined in Clause 2 of Schedule-1 of the NLD License Agreement dated December 27, 2007 except for the periods of 2007-08 and 2008-09 where the revenue under the NLD Service License was nil and the same position has continued for the last three years. The status quo should not be altered till the final outcome of the AGR case. The Respondents herein should await the final decision of the Hon'ble Supreme Court."<p></p></ul>
+21. The Respondent in its reply did not traverse the said grounds. It merely relied upon the judgment of this Tribunal.<p>
+22. At the time of hearing nobody appeared on behalf of the respondent.</p><p>
+23. Mr. Gopal Jain, learned counsel appearing on behalf of the petitioner would submit that the impugned demand is without any authority of law and thus must be set aside.</p><p>
+24. We, having regard to the materials brought on record, find substance in the said contention. The activities which were required to be taken into consideration for the purpose of assessing the licensee fee were the activities of a licensee. Activities in terms of a registration certificate ex facie are not the activities of a licensee; the same being distinct and separate ones.</p><p>
+25. The activities of a certificate holder of IP-I Registration being not the activities carried out by a licensee, the same would not be subject to payment of any license fee while assessing an NLD licensee. The respondent has wrongly included revenue of another concern and, thus, the same, prima facie, is contrary to the order of this Tribunal dated 7.7.2006 which we are informed at the Bar has been upheld by the Supreme Court of India.</p><p>
+26. So far as the judgment of this Tribunal dated 30.8.2007 is concerned, the same is pending decision before the Supreme Court of India. The respondent itself has issued the impugned demand relying on or on the basis of the said judgment dated 30.8.2007, but at the same time raised a contention that the impugned demand would be subject to the result of the Supreme Court judgment.</p><p>
+27. The impugned demand, therefore, to the said extent is self contradictory and inconsistent.</p><p>
+28. For the reasons aforementioned, the impugned demand subject to any decision of the Supreme Court of India is clearly unsustainable.</p><p>
+29. This petition is allowed.</p><p>
+30. In the facts and circumstances of the case, however, there shall be no order as to costs.</p><p>
+.</p><p></p><center>____________<p><font color="#0080ff">© Chawla Publications (P) Ltd.</font></p></center><p></p><p><span class="hidden-print"> ( <a href="Judgement.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PLUV25gv%2fdFwH1dsq3%2b8cwxyWgrwc5TEDKA0bC6ze%2b3g0mVL7yidh10ZTrNpZQ3%2b4TzR%2bwWZoI7B7F9yDDdcdu9%2bkDB%2fTMuWkAd8VJtJuQi8kDvVERjKwjmVcZUuqbnEJPsOkUYanQqkqAeQfFf%2fv8D&amp;LCTERMINAL=0&amp;LCMATCHES=0">Previous</a>  <a href="Results.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PLUV25gv%2fdFwH1dsq3%2b8cwxxph0VtNUZAz0C1GAFCqn7WxqKkHDJGufFcrw1k6Bm6GuI2QJDMon2BaEEGsdpPj0zklxziBo1qADLj3vVBTo3qHpF9K9CGbMV7a%2f93WY84kbJ7nJdeymc4qrq1zUkmzY&amp;LCTERMINAL=0&amp;LCMATCHES=0">Hitlist</a>  <a href="Judgement.aspx?v=dp6KNQb5Byibz6VYNmbbfbMwb8MgDEYOBQY6fh7r28Jk1c7onn9M1Yckcs%2bXcISP%2bIPAYpUUDXCshmjWMZkwDfANa8lMAKuZ1Wzic4NJ8Y%2fgchPNvM%2fySmqhX%2f5wCN6ZKTXlb1HNOou7%2fBoJ0Va5h2sorLo7nO%2btcpcpDtwvpCLcmX09ojVkN6btt%2fF3Vsfv15xhABvaG9lNIS9%2fFkKdDUHIYARG1UtuwE4nLvMIQ97%2fuCkSxolw%2b42FSWh37wk1m53vMrRHjbTBqO6tmQCKiTiGo1K1ndkB%2b7xbVx0ZPfLGrpoMlgD%2fr0v0lfnOBXxHaZ0hYo2f85pR%2fJE135FfatI79ZqWCW%2fL0r7qzpCl4OiqmTnpH9US3Li8EcYzGuo1oRrE%2foVvaZPGB%2b%2bVGbYdDtFp9IHELpm0qwXtK2vyEdJnyzkkN1eyvsKWIdW8jhAv2tS7rAJwHtbuuDEOjUUlPTpKjnXCAg1tXQFjkVkN0PLUV25gv%2fdFwH1dsq3%2b8cwxdbor6iBP9N9G28vj02km2nW%2bMQ%2fGILElY008AzJFOwondgwGBQUg%2fd4p%2fqn%2f0CJ9kKxzZI9UEV0IQ5Vakxl2BjXI%2bbklRoXpqsd2R6Ey906ajdz23%2bXjOC4z9eGmQhC%2b&amp;LCTERMINAL=0&amp;LCMATCHES=0">Next</a> ) </span></p></font></div></font></ul><font face="Noto Serif"><font face="Noto Serif">
+        </font></font></div><font face="Noto Serif"><font face="Noto Serif"> 
+    </font></font>
