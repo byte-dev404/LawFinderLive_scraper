@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 import os
 
-search_term = "IP Section"
+search_term = "IP Section" # Enter your search term here
 search_in = "All Fields" # Available options (Headnote, Order, All Fields)
 
 search_options_map = {

@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 
-email = "intensivepotter@gmail.com"
-password = "639175"
+email = "Enter your email"
+password = "Enter your password"
 
 def login_and_save_state():
     with sync_playwright() as p:
